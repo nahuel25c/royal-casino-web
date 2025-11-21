@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="es" style="scroll-behavior: smooth;">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Casino Royal Events - Florida</title>
+    <style>
+        /* --- ESTILOS GENERALES --- */
+        body {
+            margin: 0;
+            font-family: 'Arial', sans-serif;
+            background-color: #0a0a0a; /* Negro fondo */
+            color: white;
+            line-height: 1.6;
+        }
+
+        /* --- BARRA DE NAVEGACIÓN --- */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 5% ; /* 5% de margen a los lados */
+            background-color: #000;
+            border-bottom: 1px solid #333;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            flex-wrap: wrap; /* Para que no se rompa en celular */
+        }
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #DAA520; /* Dorado */
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        .menu {
+            display: flex;
+            gap: 20px;
+        }
+        .menu a {
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+            transition: color 0.3s;
+        }
+        .menu a:hover {
+            color: #DAA520;
+        }
+
+        /* --- HERO (PORTADA) --- */
+        .hero {
+            height: 90vh;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1511193311914-0346f16efe90?q=80&w=2073&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        h1 {
+            font-size: clamp(2rem, 5vw, 4rem); /* Texto responsive: crece según la pantalla */
+            margin-bottom: 10px;
+            line-height: 1.2;
+        }
+        
+        h2 {
+            font-size: clamp(1rem, 2vw, 1.5rem);
+            font-weight: normal;
+            color: #ccc;
+            margin-bottom: 40px;
+        }
+
+        /* --- BOTONES --- */
+        .btn-gold {
+            background: linear-gradient(45deg, #FFD700, #DAA520);
+            color: #000;
+            padding: 15px 35px;
+            font-size: 18px;
+            font-weight: bold;
+            border: none;
+            cursor: pointer;
+            text-transform: uppercase;
+            border-radius: 5px;
+            text-decoration: none;
+            display: inline-block;
+            transition: transform 0.3s, box-shadow 0.3s;
+            box-shadow: 0 0 15px rgba(218, 165, 32, 0.4);
+        }
+        .btn-gold:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 25px rgba(218, 165, 32, 0.8);
+        }
+
+        /* --- SECCIÓN SERVICIOS --- */
+        section {
+            padding: 80px 20px;
+            text-align: center;
+            border-bottom: 1px solid #222;
+        }
+
+        .grid-mesas {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap; /* CLAVE: Esto hace que bajen en celular */
+            gap: 30px;
+            margin-top: 40px;
+        }
+        .tarjeta {
+            background-color: #151515;
+            padding: 30px;
+            width: 100%;
+            max-width: 300px;
+            border: 1px solid #333;
+            border-radius: 10px;
+            transition: all 0.3s;
+        }
+        .tarjeta:hover {
+            background-color: #222;
+            border-color: #DAA520;
+            transform: translateY(-5px); /* Efecto de elevación */
+        }
+        .tarjeta h3 { color: #DAA520; font-size: 1.5rem; margin-top: 0; }
+        .tarjeta p { color: #bbb; }
+
+        /* --- FORMULARIO --- */
+        .form-container {
+            max-width: 500px;
+            margin: 0 auto; /* Centrar horizontalmente */
+            background-color: #151515;
+            padding: 30px;
+            border-radius: 10px;
+            border: 1px solid #333;
+        }
+        
+        input, textarea {
+            width: 100%;
+            box-sizing: border-box; /* Para que el padding no rompa el ancho */
+            padding: 15px;
+            margin-bottom: 15px;
+            background: #222;
+            border: 1px solid #444;
+            color: white;
+            border-radius: 5px;
+            font-family: inherit;
+        }
+        input:focus, textarea:focus {
+            border-color: #DAA520;
+            outline: none;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #555;
+            font-size: 12px;
+            background-color: #000;
+        }
+
+        /* Ajustes para Celulares muy pequeños */
+        @media (max-width: 600px) {
+            nav { flex-direction: column; gap: 15px; }
+            .menu { gap: 15px; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">ROYAL CASINO</div>
+        <div class="menu">
+            <a href="#inicio">Inicio</a>
+            <a href="#servicios">Mesas</a>
+            <a href="#contacto">Contacto</a>
+        </div>
+    </nav>
+
+    <header class="hero" id="inicio">
+        <h1>LLEVAMOS LAS VEGAS<br>A TU FIESTA</h1>
+        <h2>Renta de mesas de casino y dealers profesionales</h2>
+        
+        <a href="https://wa.me/5491100000000?text=Hola!%20Me%20interesa%20cotizar%20un%20evento." class="btn-gold" target="_blank">
+            Chatear por WhatsApp
+        </a>
+    </header>
+
+    <section id="servicios">
+        <h2 style="color: #DAA520; font-size: 2.5rem; margin-bottom: 10px;">Nuestras Mesas</h2>
+        <p style="color: #888;">Experiencia premium garantizada en cada juego.</p>
+        
+        <div class="grid-mesas">
+            <div class="tarjeta">
+                <h3>Poker Texas</h3>
+                <p>Mesa ovalada profesional para 10 jugadores. Incluye fichas de cerámica numeradas y cartas Copag.</p>
+            </div>
+            <div class="tarjeta">
+                <h3>Blackjack</h3>
+                <p>La favorita de todos. Incluye mesa media luna, sabot profesional, descartador y dealer uniformado.</p>
+            </div>
+            <div class="tarjeta">
+                <h3>Ruleta</h3>
+                <p>Ruleta de madera maciza estilo americano (0 y 00). Incluye rastrillo y display de números ganadores.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto">
+        <h2 style="color: white;">Solicitar Presupuesto</h2>
+        <p style="color: #ccc; margin-bottom: 30px;">Déjanos tus datos y te enviamos el catálogo por correo.</p>
+        
+        <div class="form-container">
+            <form action="https://formspree.io/f/xanvgyve" method="POST">
+                
+                <input type="text" name="nombre" placeholder="Tu Nombre Completo" required>
+                
+                <input type="email" name="email" placeholder="Tu Correo Electrónico" required>
+                
+                <input type="tel" name="telefono" placeholder="Tu Teléfono (Opcional)">
+
+                <textarea name="mensaje" rows="5" placeholder="¿Para qué fecha es el evento? ¿Qué mesas te interesan?" required></textarea>
+                
+                <button type="submit" class="btn-gold" style="width: 100%;">ENVIAR SOLICITUD</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        © 2025 Royal Casino Events Florida<br>
+        Diseño Web & Desarrollo Front-End
+    </footer>
+
+</body>
+</html>
